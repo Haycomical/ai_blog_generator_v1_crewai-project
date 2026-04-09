@@ -1,0 +1,8 @@
+{
+  "builds": [
+    {
+      "src": "src/ai_blog_generator/main.py",
+      "use": "@vercel/python"
+    }
+  ]
+}
